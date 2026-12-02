@@ -1,6 +1,6 @@
-https://make.fun/badge/stocks-race-24h-20261202-0400.svg
-https://make.fun/badge/stocks-race-24h-20261202-0400/competition.svg
-https://make.fun/badge/stocks-race-24h-20261202-0400/reward.svg
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/ovokai/stocks-race-24h-20261202/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/ovokai/stocks-race-24h-20261202/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
 
 [Race a tokenized stock trading bot live for 24 hours](https://make.fun/bounty/stocks-race-24h-20261202-0400)
 
